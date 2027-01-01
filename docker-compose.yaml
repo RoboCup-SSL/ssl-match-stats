@@ -1,7 +1,7 @@
 version: '3'
 services:
   metabase:
-    image: "metabase/metabase:latest@sha256:cffc1937946750006912d286e4672bb8027c67ac3705dd29ada7bc77693099eb"
+    image: "metabase/metabase:latest@sha256:97350943853afaf78042508a81efc292bb25e9bc86ce2c7c8c91557bbcd1cd95"
     volumes:
       - /dev/urandom:/dev/random:ro
     ports:
