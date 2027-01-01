@@ -33,7 +33,7 @@ services:
       - "5432:5432"
 
   flyway:
-    image: "flyway/flyway:13@sha256:dc0a03853a53ed0b323d96918c9ec392b56b381617d1ed2df4c05b162a3318be"
+    image: "flyway/flyway:13@sha256:c296dd596087448646d5133af517e2135821cad84f4db9dece0ee96d6df962d4"
     command: -url=jdbc:postgresql://db:5432/ssl_match_stats -schemas=public -user=ssl_match_stats -password=ssl_match_stats -connectRetries=60 migrate
     volumes:
       - ./sql/flyway:/flyway/sql
